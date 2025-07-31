@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mis comprobantes</string>
+    <string name="busquedaComprobante">Ingrese el número de comprobante</string>
+    <string name="Cliente">Cliente</string>
+    <string name="Vendedor">Vendedor</string>
+    <string name="Fecha">Fecha de emisión</string>
+    <string name="Dias">Días</string>
+    <string name="Saldo">Saldo</string>
+    <string name="FechaVencimiento">Fecha de vencimiento</string>
+</resources>
