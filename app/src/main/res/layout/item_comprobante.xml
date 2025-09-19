@@ -1,53 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="5dp">
+    android:layout_marginBottom="5dp"
+    app:cardBackgroundColor="@android:color/white"
+    app:cardElevation="2dp">
 
     <LinearLayout
         android:id="@+id/contenedor_item_comprobante"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:background="@color/colorTable">
+        android:padding="8dp"
+        android:minHeight="48dp">
 
         <TextView
             android:id="@+id/item_txtCodigo"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center"/>
+            android:textColor="@android:color/black"
+            android:gravity="center"
+            android:layout_gravity="center_vertical"/>
 
         <TextView
             android:id="@+id/item_txtDescripcion"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_weight="3"
             android:inputType="textMultiLine"
-            android:lines="5"
+            android:lines="2"
             android:minLines="1"
-            android:maxLines="10"/>
+            android:maxLines="3"
+            android:textColor="@android:color/black"
+            android:gravity="center_vertical"
+            android:layout_gravity="center_vertical"/>
 
         <TextView
             android:id="@+id/item_txtCantidad"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center"/>
+            android:textColor="@android:color/black"
+            android:gravity="center"
+            android:layout_gravity="center_vertical"/>
 
         <TextView
             android:id="@+id/item_txtUnidad"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center"/>
+            android:textColor="@android:color/black"
+            android:gravity="center"
+            android:layout_gravity="center_vertical"/>
 
         <TextView
             android:id="@+id/item_txtTotal"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:gravity="center"/>
+            android:textColor="@android:color/black"
+            android:gravity="center"
+            android:layout_gravity="center_vertical"/>
     </LinearLayout>
 
 </androidx.cardview.widget.CardView>

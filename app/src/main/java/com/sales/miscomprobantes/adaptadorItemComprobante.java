@@ -29,16 +29,18 @@ public class adaptadorItemComprobante extends RecyclerView.Adapter<adaptadorItem
 
     @Override
     public void onBindViewHolder(@NonNull viewHolderItemComprobante holder, int position) {
-        holder.txtCodigo.setText(itemComprobantes.get(position).getCodigo());
-        holder.txtDescripcion.setText(itemComprobantes.get(position).getDescripcion());
-        holder.txtCantidad.setText(itemComprobantes.get(position).getCantidad().toString());
-        holder.txtUnidad.setText(itemComprobantes.get(position).getUnidad());
-        holder.txtTotal.setText(itemComprobantes.get(position).getTotal().toString());
+        itemComprobante item = itemComprobantes.get(position);
+        
+        holder.txtCodigo.setText(item.getCodigo() != null ? item.getCodigo() : "");
+        holder.txtDescripcion.setText(item.getDescripcion() != null ? item.getDescripcion() : "");
+        holder.txtCantidad.setText(item.getCantidad() != null ? item.getCantidad().toString() : "0");
+        holder.txtUnidad.setText(item.getUnidad() != null ? item.getUnidad() : "");
+        holder.txtTotal.setText(item.getTotal() != null ? item.getTotal().toString() : "0.00");
     }
 
     @Override
     public int getItemCount() {
-        return itemComprobantes.size();
+        return itemComprobantes != null ? itemComprobantes.size() : 0;
     }
 
     public class viewHolderItemComprobante extends RecyclerView.ViewHolder {
